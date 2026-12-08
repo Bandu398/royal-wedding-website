@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210d16">
+
+  <title>शुभविवाह सोहळा | Royal Wedding Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="sparkles"></canvas>
+  <div class="petal-field" id="petalField"></div>
+
+  <!-- OPENING COVER -->
+  <section class="cover-screen" id="coverScreen">
+
+    <div class="cover-border"></div>
+
+    <div class="cover-content">
+
+      <div class="ganpati">॥ श्री गणेशाय नमः ॥</div>
+      <div class="om-symbol">ॐ</div>
+
+      <p class="small-heading">सस्नेह निमंत्रण</p>
+
+      <h1>शुभविवाह सोहळा</h1>
+
+      <div class="gold-line"></div>
+
+      <p class="cover-subtitle">
+        दोन मनांचा, दोन परिवारांचा<br>
+        एक सुंदर मंगलमय प्रवास...
+      </p>
+
+      <div class="couple-photos">
+
+        <div class="portrait-frame">
+          <div class="portrait-inner">
+            <img id="bridePhoto" src="images/bride.jpg" alt="वधू">
+          </div>
+          <p>वधू</p>
+          <h2>वधूचे नाव</h2>
+        </div>
+
+        <div class="union-symbol">❧</div>
+
+        <div class="portrait-frame">
+          <div class="portrait-inner">
+            <img id="groomPhoto" src="images/groom.jpg" alt="वर">
+          </div>
+          <p>वर</p>
+          <h2>वराचे नाव</h2>
+        </div>
+
+      </div>
+
+      <p class="cover-family">
+        यांच्या शुभविवाह प्रसंगी आपण सहकुटुंब उपस्थित राहून
+        वधू-वरास शुभाशीर्वाद द्यावेत, ही नम्र विनंती.
+      </p>
+
+      <button class="open-button" id="openInvite">
+        आमंत्रण पहा <span>✦</span>
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- INVITATION PAGE -->
+  <main class="invite-screen hidden" id="inviteScreen">
+
+    <nav class="top-nav">
+      <button id="backCover" class="nav-button">← मागे जा</button>
+      <button id="musicToggle" class="nav-button">
+        ♫ <span id="musicLabel">संगीत सुरू करा</span>
+      </button>
+    </nav>
+
+    <header class="hero-section reveal">
+
+      <p class="ganpati">॥ श्री गणेशाय नमः ॥</p>
+
+      <p class="small-heading">॥ शुभमंगल सावधान ॥</p>
+
+      <h1>शुभविवाह सोहळा</h1>
+
+      <div class="gold-line"></div>
+
+      <p class="hero-text">
+        आनंदाच्या या मंगलमय क्षणी<br>
+        आपल्या उपस्थितीने आमचा आनंद द्विगुणित करावा.
+      </p>
+
+      <h2 class="couple-names">
+        वधूचे नाव <span>&</span> वराचे नाव
+      </h2>
+
+      <p class="date-text">आपली उपस्थिती हीच आमच्यासाठी अनमोल भेट!</p>
+
+    </header>
+
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section reveal">
+
+      <h2>विवाह सोहळ्याची प्रतीक्षा</h2>
+
+      <div class="countdown">
+
+        <div class="time-box">
+          <strong id="days">00</strong>
+          <span>दिवस</span>
+        </div>
+
+        <div class="time-box">
+          <strong id="hours">00</strong>
+          <span>तास</span>
+        </div>
+
+        <div class="time-box">
+          <strong id="minutes">00</strong>
+          <span>मिनिटे</span>
+        </div>
+
+        <div class="time-box">
+          <strong id="seconds">00</strong>
+          <span>सेकंद</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EVENTS -->
+    <section class="events-section">
+
+      <div class="section-heading reveal">
+        <p>आनंदाचे क्षण</p>
+        <h2>विवाह सोहळ्यातील कार्यक्रम</h2>
+        <div class="gold-line"></div>
+      </div>
+
+
+      <div class="events-grid">
+
+        <!-- ENGAGEMENT -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/engagement.jpg" alt="साखरपुडा">
+          </div>
+          <div class="event-content">
+            <span class="event-number">01</span>
+            <h3>साखरपुडा सोहळा</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+
+        <!-- SANGEET -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/sangeet.jpg" alt="संगीत सोहळा">
+          </div>
+          <div class="event-content">
+            <span class="event-number">02</span>
+            <h3>संगीत सोहळा</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+
+        <!-- MEHENDI -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/mehendi.jpg" alt="मेहंदी सोहळा">
+          </div>
+          <div class="event-content">
+            <span class="event-number">03</span>
+            <h3>मेहंदी सोहळा</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+
+        <!-- HALDI -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/haldi.jpg" alt="हळदी सोहळा">
+          </div>
+          <div class="event-content">
+            <span class="event-number">04</span>
+            <h3>हळदीचा सोहळा</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+
+        <!-- WEDDING -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/wedding.jpg" alt="शुभविवाह">
+          </div>
+          <div class="event-content">
+            <span class="event-number">05</span>
+            <h3>शुभविवाह सोहळा</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+
+        <!-- RECEPTION -->
+        <article class="event-card reveal">
+          <div class="event-image">
+            <img src="images/reception.jpg" alt="स्वागत समारंभ">
+          </div>
+          <div class="event-content">
+            <span class="event-number">06</span>
+            <h3>स्वागत समारंभ</h3>
+            <p>तारीख लिहा</p>
+            <p>वेळ लिहा</p>
+            <p>स्थळ लिहा</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">स्थळाचा नकाशा पहा ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- FAMILY -->
+    <section class="family-section reveal">
+
+      <p class="small-heading">आपले स्नेहांकित</p>
+      <h2>आमंत्रक परिवार</h2>
+
+      <div class="gold-line"></div>
+
+      <div class="family-content">
+        <h3>श्री. व सौ. वधूचे आई-वडील</h3>
+        <p>वधूचा परिवार</p>
+
+        <div class="family-divider">❧ ❖ ❧</div>
+
+        <h3>श्री. व सौ. वराचे आई-वडील</h3>
+        <p>वराचा परिवार</p>
+      </div>
+
+    </section>
+
+
+    <!-- RSVP -->
+    <section class="rsvp-section reveal">
+
+      <p>आपली उपस्थिती कळवा</p>
+      <h2>आपली वाट पाहत आहोत!</h2>
+
+      <p class="rsvp-text">
+        या आनंदाच्या क्षणी आपली उपस्थिती आम्हाला खूप आनंद देईल.
+      </p>
+
+      <a href="#" class="rsvp-button" id="rsvpLink">
+        WhatsApp वर उत्तर द्या
+      </a>
+
+    </section>
+
+
+    <footer>
+      <div class="gold-line"></div>
+      <p>॥ शुभमंगल ॥</p>
+      <p>आपले स्नेहांकित — वधू आणि वर परिवार</p>
+      <small>Made with love ♥</small>
+    </footer>
+
+  </main>
+
+
+  <audio id="weddingAudio" loop preload="none" src="music/wedding.mp3"></audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
